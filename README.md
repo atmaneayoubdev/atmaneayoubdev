@@ -38,19 +38,19 @@ Outside work I run small, public experiments, mostly Arabic NLP and calibrated d
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lab-log-dark.svg"><img alt="Lab log: next, LoRA on the same 460 MSA to Emirati pairs; shipped arabic-dialect-steer; benchmarked Qwen4-35B-A3B locally on an M5 Pro at 56 tok/s; shipped jev-ar, jevmem and evalcascade." src="assets/lab-log-light.svg" width="100%"></picture>
 
-<br><br>
+<br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-path-dark.svg"><img alt="03 Path" src="assets/h-path-light.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/path-dark.svg"><img alt="2018 full-stack and mobile freelance; 2021 ML and data science freelance; 2023 AI/ML Engineer at eData, Dubai; 2025 to now Senior AI/ML Engineer at First.tech Group, Abu Dhabi. MSc Artificial Intelligence and BSc Computer Science, USTO-MB, Oran." src="assets/path-light.svg" width="100%"></picture>
 
-<br><br>
+<br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-toolkit-dark.svg"><img alt="04 Toolkit" src="assets/h-toolkit-light.svg" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img alt="Toolkit: PyTorch, TensorFlow, Transformers, PEFT/LoRA, llama.cpp, vLLM, Ollama; RAG, agents, LangGraph, LlamaIndex, Qdrant, pgvector; OpenCV, OCR, document understanding; scikit-learn, XGBoost, LightGBM, CatBoost, SHAP; FastAPI, Docker, Kubernetes, MLflow, AWS, Azure, GCP; TypeScript, Next.js, React, Flutter, Postgres." src="assets/toolkit-light.svg" width="100%"></picture>
 
-<br><br>
+<br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-principles-dark.svg"><img alt="05 How I work" src="assets/h-principles-light.svg" width="100%"></picture>
 
